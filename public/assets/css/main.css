@@ -1,0 +1,384 @@
+/* ==============Reset CSS======================== */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/* ========================================= */
+
+/* Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+
+/* CSS untuk slider */
+.slider {
+    width: 100%;
+    height: 100%; /* Sesuaikan tinggi slider */
+    overflow: hidden;
+    position: relative;
+}
+
+/* CSS untuk setiap item gambar */
+.slider-item {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    transition: opacity 1s ease-in-out; /* Transisi gambar */
+    opacity: 0;
+}
+
+/* Menambahkan styling untuk teks di tengah gambar */
+.slider-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #F5F5DC; /* Warna teks */
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    z-index: 1; /* Pastikan teks muncul di atas gambar */
+}
+
+/* Styling untuk h2 dan p di dalam .slider-text */
+.slider-text h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+    font-style: italic;
+}
+
+.slider-text p {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+/* Membuat gambar pertama muncul */
+.slider-item.active {
+    opacity: 1;
+}
+
+
+/* Slider di ponsel */
+@media (max-width: 768px) {
+    .slider {
+        height: 500px; /* Sesuaikan tinggi di ponsel */
+    }
+}
+
+/* ======================================= */
+
+/* Header */
+.header {
+    position: fixed; 
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    background-color: rgba(28, 28, 28, 0.2); 
+    z-index: 100; 
+    padding: 10px 20px 10px 20px;
+    text-align: left; 
+}
+
+.header h1 {
+	font-size: 55px;
+	margin: 5px;
+	color: #F5F5DC;
+	margin-left: 30px;
+    font-weight: bold;
+}
+
+.header p{
+	font-size: 22px;
+	margin: 5px;
+	color: #F5F5DC;
+	margin-left: 30px;
+    font-weight: 600;
+}
+
+.tanggal {
+    font-style: italic;
+    display: flex;
+    align-items: center;
+}
+
+.tanggal i {
+    font-size: 22px;
+    margin-right: 10px;
+    color: inherit;
+}
+
+.container {
+    margin-top: 50px; 
+}
+
+.settings-link {
+    position: relative;
+    z-index: 999; 
+    margin-left: 2000px;
+}
+
+
+.settings-link a {
+    display: inline-block; /* Pastikan link dapat diklik */
+    color: #F5F5DC; /* Sesuaikan warna */
+    text-decoration: none; /* Hilangkan underline */
+    font-size: 18px; /* Sesuaikan ukuran */
+}
+
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; 
+        text-align: center;
+    }
+    
+}
+/* ============================= */
+
+
+
+/* Main Content */
+.main-content {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(28, 28, 28, 0.5);
+    padding: 8px;
+    display: flex; /* Flexbox untuk tata letak kartu */
+    justify-content: center; /* Memberi jarak antar kartu */
+    gap: 10%; /* Jarak antar kartu */
+    z-index: 5; /* Pastikan berada di atas slider */
+    color: #F5F5DC;
+    box-sizing: border-box; /* Agar padding dan margin dihitung dalam lebar */
+    flex-wrap: wrap; /* Membuat kartu bisa melipat ke baris baru */
+    justify-content: space-evenly; /* Agar kartu tersebar merata */
+}
+
+/* Card */
+.card {
+    padding: 8px; /* Ruang di dalam kartu */
+    border-radius: 8px; /* Sudut kartu melengkung */
+    text-align: center; /* Teks di tengah kartu */
+    width: 20%; /* Gunakan persentase agar kartu lebih responsif */
+    max-width: 120px; /* Maksimal lebar kartu */
+    font-family: Arial, sans-serif;
+    box-sizing: border-box; /* Agar padding dan margin dihitung dalam lebar */
+    margin-bottom: 8px; /* Memberi jarak antar baris */
+}
+
+.card h2 {
+    font-size: 42px;
+    padding: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.card p {
+    font-size: 42px;
+    padding: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Responsif untuk perangkat dengan layar lebih kecil */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 10px;
+        gap: 5%;
+    }
+
+    .card {
+        width: 45%; /* Lebar kartu 45% pada tablet */
+    }
+
+    .card h2 {
+        font-size: 32px; /* Mengurangi ukuran font judul */
+    }
+
+    .card p {
+        font-size: 32px; /* Mengurangi ukuran font jam */
+    }
+}
+
+@media (max-width: 480px) {
+    .main-content {
+        padding: 5px;
+        gap: 5%;
+    }
+
+    .card {
+        width: 80%; /* Lebar kartu lebih besar pada ponsel */
+        max-width: none; /* Tidak ada batasan lebar maksimum */
+    }
+
+    .card h2 {
+        font-size: 24px; /* Ukuran font judul lebih kecil */
+    }
+
+    .card p {
+        font-size: 24px; /* Ukuran font jam lebih kecil */
+    }
+}
+
+/* Teks berjalan */
+.marquee {
+    width: 100%;
+    height: 175px;
+    z-index: 5;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+}
+
+.marquee-text {
+    position: absolute;
+    white-space: nowrap;
+    color: white;
+    font-size: 29px;
+    font-weight: bold;
+    animation: moveText 40s linear infinite;
+}
+
+/* Keyframes untuk animasi teks berjalan */
+@keyframes moveText {
+    0% {
+        left: 100%; /* Mulai dari sisi kanan */
+    }
+    100% {
+        left: -100%; /* Berhenti di sisi kiri */
+    }
+}
+/* ================================== */
+
+
+/* Clock Section */
+.clock {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin-top: -10px;
+    width: 100%;
+    z-index: 30;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock .intro-container {
+    display: flex;
+    width: 100%; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 20px 0 20px; 
+    margin-top: 190px;
+}
+
+.clock .left {
+    flex: 0; 
+    text-align: left;
+    /* background-color: rgba(28, 28, 28, 0.2) */
+}
+
+.clock .right {
+    flex: -1;
+    text-align: right; 
+    /* background-color: rgba(28, 28, 28, 0.2); */
+}
+
+.clock h2 {
+    margin: 0;
+    font-size: 65px;
+    color: #ffffff;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: bold;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 768px) {
+    .clock .intro-container {
+        flex-direction: column; /* Tumpuk elemen secara vertikal */
+        align-items: center; /* Tengahkan elemen */
+        padding: 10px;
+    }
+
+    .clock .left, .clock .right {
+        flex: 1; /* Elemen mengambil proporsi yang sama */
+        text-align: center; /* Teks di tengah */
+        width: 100%; /* Lebar penuh */
+    }
+
+    .clock h2 {
+        font-size: 45px; /* Ukuran font lebih kecil */
+        padding: 5px; /* Sesuaikan padding */
+    }
+}
+
+@media (max-width: 480px) {
+    .clock h2 {
+        font-size: 35px; /* Ukuran font untuk layar sangat kecil */
+    }
+}
+
+
+
+
+/* Tambahan CSS untuk mengatasi overflow */
+body {
+    overflow-x: hidden;
+}
+
+.container, .slider, .main-content, .header, .marquee {
+    max-width: 100vw;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
